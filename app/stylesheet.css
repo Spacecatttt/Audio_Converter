@@ -1,0 +1,107 @@
+/* Button Styles */
+
+
+
+QPushButton.darkGreen {
+    background-color: #28a745;
+    color: white;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 4px;
+}
+
+QPushButton.darkGreen:hover {
+    background-color: #218838;
+}
+
+QPushButton.darkGreen:pressed {
+    background-color: #1e7e34;
+}
+
+QPushButton.blue {
+    background-color: #0069d9;
+    color: white;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 4px;
+}
+
+QPushButton.blue:hover {
+    background-color: #005cbf;
+}
+
+QPushButton.blue:pressed {
+    background-color: #004ea8;
+}
+
+QPushButton.purple {
+    background-color: #6f42c1;
+    color: white;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 4px;
+}
+
+QPushButton.purple:hover {
+    background-color: #5a32a3;
+}
+
+QPushButton.purple:pressed {
+    background-color: #4a2789;
+}
+
+QPushButton.red {
+    background-color: #c03946;
+    color: #f0f0f0;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 4px;
+}
+
+QPushButton.red:hover {
+    background-color: #ae2e3d;
+}
+
+QPushButton.red:pressed {
+    background-color: #952832;
+}
+
+QPushButton:disabled,
+QWidget:disabled {
+    background-color: #8e8e8ea7;
+    color: #aaaaaa;
+}
+
+/* Progress Bar Styles */
+QProgressBar {
+    border: 2px solid grey;
+    border-radius: 5px;
+    text-align: center;
+    height: 20px;
+}
+
+QProgressBar::chunk {
+    background-color: #05B8CC;
+    width: 20px;
+}
+
+/* Stat area */
+QWidget.statArea {
+    background-color: rgba(30, 30, 30, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+}
+
+QLabel.matched {
+    color: #2ecc71;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 5px;
+}
+
+QLabel.unique {
+    color: #ff9f43;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 5px;
+}
